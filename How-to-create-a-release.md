@@ -22,6 +22,7 @@ To determine the new RHEL-8 version number, first identify the latest version of
 <details>
   <summary>3. Update inspec.yml and README.md files.</summary>
 Ensure that the updated release of RHEL-8 is updated in the inspec.yml and README.md files. Reference example images below from RHEL-7.
+
 <img width="707" alt="Screen Shot 2022-07-28 at 6 03 37 PM" src="https://user-images.githubusercontent.com/79539195/181647060-71cc8d01-6382-4a79-8cac-00734127599c.png">
 
 <img width="604" alt="Screen Shot 2022-07-28 at 6 04 21 PM" src="https://user-images.githubusercontent.com/79539195/181647110-7fb7882e-a405-4df4-a25c-f7d41ff7cba1.png">
