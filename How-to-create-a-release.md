@@ -1,5 +1,5 @@
 The RHEL-8 baseline allows the automation of building, testing, and deployment of the STIG pipeline. 
-To create a release of the RHEL-8 so that it includes the latest STIG dependency, new updates or functionality, follow the instruction s posted here. 
+To create a release of the RHEL-8 so that it includes the latest STIG dependency, new updates or functionality, follow the instructions posted here. 
 
 These instructions ensures that the latest dependencies, or any changes are included, and the appropriate tags when making a release are specified.
 
