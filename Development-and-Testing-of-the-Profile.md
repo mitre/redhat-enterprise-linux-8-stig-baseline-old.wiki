@@ -459,7 +459,7 @@ In our testing workflow, we have defined four test suites to test different depl
 
 For more details on Test Kitchen's workflow, refer to the [official documentation](http://kitchen.ci/docs/getting-started/).
 
-<!-- ```mermaid
+```mermaid
 journey
     title Test Kitchen Workflow
     section Setup
@@ -481,9 +481,7 @@ journey
     section Pass/Fail the Run
       Threshold Met: 5: 
       Threshold Not Met: :1 
-``` -->
-
-![test](./kitchen-workflow-dark.svg)
+```
 
 ## Test Kitchen Create Stage
 
